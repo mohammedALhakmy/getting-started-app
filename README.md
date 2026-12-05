@@ -1,1 +1,9 @@
+<<<<<<< HEAD
 # afakarany_docker_test
+=======
+# Getting started
+
+This repository is a sample application for users following the getting started guide at https://docs.docker.com/get-started/.
+
+The application is based on the application from the getting started tutorial at https://github.com/docker/getting-started
+>>>>>>> 6b025fc53bc7b9bef435d6b09bcd1da5a871c9cc
