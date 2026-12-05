@@ -32,5 +32,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/afakarany_docker_test:latest
-            ghcr.io/${{ github.repository_owner }}/afakarany_docker_test:${{ github.sha }}
+            ghcr.io/mohammedalhakmy/afakarany_docker_test:latest
+            ghcr.io/mohammedalhakmy/afakarany_docker_test:${{ github.sha }}
